@@ -15,7 +15,7 @@
 <p align="center">
 <a href="https://github.com/Siddhuperuri/miracle"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/link-artwork-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/labels/link-artwork-light.svg"><img alt="The artwork" src="./assets/labels/link-artwork-dark.svg" height="22"></picture></a>
 &nbsp;&nbsp;
-<a href="https://siddhartha-portfolio-nine.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/labels/link-portfolio-light.svg"><img alt="Portfolio" src="./assets/labels/link-portfolio-dark.svg" height="22"></picture></a>
+<a href="https://portfolio-iteration-1.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/labels/link-portfolio-light.svg"><img alt="Portfolio" src="./assets/labels/link-portfolio-dark.svg" height="22"></picture></a>
 &nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/siddharthaperuri"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/link-linkedin-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/labels/link-linkedin-light.svg"><img alt="LinkedIn" src="./assets/labels/link-linkedin-dark.svg" height="22"></picture></a>
 &nbsp;&nbsp;
@@ -90,7 +90,7 @@
   <img alt="The title PORTFOLIO, drawn as exact construction geometry: public code, live on Vercel. Four boxes joined by arrows: content as typed project records, pages in Next.js and React, three.js and React Three Fiber for the scene, and GSAP and Framer Motion for motion. Below, nine squares, one per project record, the latest two filled, with an ember on the last." src="./assets/portfolio-dark.svg" width="100%">
 </picture>
 
-<p><a href="https://siddhartha-portfolio-nine.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/labels/portfolio-light.svg"><img alt="Portfolio. Web portfolio, running. My portfolio: the work on this page as nine project records, in a site for a visual designer and creative front-end builder. Made with: Next.js, TypeScript, Tailwind, three.js, GSAP. Live: SIDDHARTHA-portfolio-nine.vercel.app. Source: Siddhuperuri/SIDDHARTHA-portfolio." src="./assets/labels/portfolio-dark.svg" width="100%"></picture></a></p>
+<p><a href="https://portfolio-iteration-1.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/labels/portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/labels/portfolio-light.svg"><img alt="Portfolio. Web portfolio, running. My portfolio: the work on this page as nine project records, in a site for a visual designer and creative front-end builder. Made with: Next.js, TypeScript, Tailwind, three.js, GSAP. Live: SIDDHARTHA-portfolio-nine.vercel.app. Source: Siddhuperuri/SIDDHARTHA-portfolio." src="./assets/labels/portfolio-dark.svg" width="100%"></picture></a></p>
 
 <br>
 
